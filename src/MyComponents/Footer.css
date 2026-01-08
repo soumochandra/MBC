@@ -1,0 +1,190 @@
+/* ================================
+   MB CARPETS – ELITE FOOTER
+   ================================ */
+
+.footer {
+  position: relative;
+  background: linear-gradient(135deg, #0b1d26, #102733, #173944);
+  color: #e5e5e5;
+  padding: 5rem 3rem 2rem;
+  overflow: hidden;
+}
+
+/* Ambient glow */
+.footer::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background:
+    radial-gradient(circle at 20% 20%, rgba(25, 135, 84, 0.15), transparent 40%),
+    radial-gradient(circle at 80% 80%, rgba(13, 202, 240, 0.12), transparent 40%);
+  z-index: 0;
+}
+
+/* ================================
+   FOOTER LAYOUT
+   ================================ */
+
+.footer-container {
+  position: relative;
+  z-index: 1;
+  max-width: 1200px;
+  margin: auto;
+  display: grid;
+  grid-template-columns: 2fr 1fr 1.2fr;
+  gap: 3.5rem;
+  animation: footerFadeUp 1s ease-out both;
+}
+
+@keyframes footerFadeUp {
+  from {
+    opacity: 0;
+    transform: translateY(40px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* ================================
+   BRAND
+   ================================ */
+
+.footer-brand h2 {
+  font-size: 2rem;
+  font-weight: 800;
+  letter-spacing: 4px;
+  text-transform: uppercase;
+  margin-bottom: 1rem;
+  color: #ffffff;
+}
+
+/* Elegant divider */
+.footer-brand h2::after {
+  content: "";
+  display: block;
+  width: 80px;
+  height: 3px;
+  margin-top: 0.8rem;
+  background: linear-gradient(90deg, #198754, #0dcaf0);
+}
+
+.footer-brand p {
+  max-width: 420px;
+  line-height: 1.8;
+  font-size: 0.95rem;
+  color: #cfd8dc;
+}
+
+/* ================================
+   SECTION HEADINGS
+   ================================ */
+
+.footer h5 {
+  font-size: 1.1rem;
+  font-weight: 600;
+  margin-bottom: 1.4rem;
+  position: relative;
+}
+
+/* Animated underline sweep */
+.footer h5::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: -6px;
+  width: 0;
+  height: 2px;
+  background: linear-gradient(90deg, #198754, #0dcaf0);
+  transition: width 0.5s ease;
+}
+
+.footer-links:hover h5::after,
+.footer-contact:hover h5::after {
+  width: 60px;
+}
+
+/* ================================
+   LINKS – MICRO INTERACTIONS
+   ================================ */
+
+.footer-links ul {
+  list-style: none;
+  padding: 0;
+}
+
+.footer-links li {
+  margin-bottom: 0.8rem;
+}
+
+.footer-links a {
+  color: #cfd8dc;
+  text-decoration: none;
+  font-size: 0.95rem;
+  position: relative;
+  padding-left: 0;
+  transition: all 0.35s ease;
+}
+
+/* Glide animation */
+.footer-links a:hover {
+  color: #00e676;
+  padding-left: 10px;
+}
+
+/* ================================
+   CONTACT
+   ================================ */
+
+.footer-contact p {
+  font-size: 0.95rem;
+  margin-bottom: 0.8rem;
+  color: #cfd8dc;
+  transition: transform 0.3s ease, color 0.3s ease;
+}
+
+.footer-contact p:hover {
+  transform: translateX(6px);
+  color: #00e676;
+}
+
+/* ================================
+   BOTTOM BAR
+   ================================ */
+
+.footer-bottom {
+  position: relative;
+  z-index: 1;
+  margin-top: 4rem;
+  padding-top: 1.4rem;
+  text-align: center;
+  font-size: 0.85rem;
+  color: #b0bec5;
+  border-top: 1px solid rgba(255, 255, 255, 0.15);
+  backdrop-filter: blur(6px);
+}
+
+/* ================================
+   RESPONSIVE
+   ================================ */
+
+@media (max-width: 900px) {
+  .footer {
+    padding: 4rem 2rem 2rem;
+  }
+
+  .footer-container {
+    grid-template-columns: 1fr;
+    text-align: center;
+  }
+
+  .footer h5::after {
+    left: 50%;
+    transform: translateX(-50%);
+  }
+
+  .footer-brand p {
+    margin: auto;
+  }
+}

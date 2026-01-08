@@ -1,0 +1,111 @@
+/* ===============================
+   CARDS ON BACKGROUND (ELITE)
+   =============================== */
+
+.carpet-bg-section {
+  position: relative;
+  padding: 6rem 3rem;
+  background: url("../abc.jpg") center / cover no-repeat;
+  overflow: hidden;
+}
+
+/* Dark overlay for contrast */
+.carpet-bg-section::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    rgba(8, 15, 20, 0.8),
+    rgba(8, 15, 20, 0.65)
+  );
+  z-index: 0;
+}
+
+/* Section title */
+.section-title {
+  position: relative;
+  z-index: 1;
+  text-align: center;
+  font-size: 2.6rem;
+  font-weight: 800;
+  letter-spacing: 2px;
+  color: #ffffff;
+  margin-bottom: 4rem;
+}
+
+/* underline */
+.section-title::after {
+  content: "";
+  display: block;
+  width: 90px;
+  height: 4px;
+  margin: 1.2rem auto;
+  background: linear-gradient(90deg, #198754, #0dcaf0);
+}
+
+/* card grid */
+.card-grid {
+  position: relative;
+  z-index: 1;
+  max-width: 1200px;
+  margin: auto;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 2.8rem;
+}
+
+/* GLASS CARD */
+.carpet-card {
+  background: rgba(255, 255, 255, 0.15);
+  backdrop-filter: blur(16px);
+  border-radius: 22px;
+  padding: 2.4rem 2rem;
+  color: #ffffff;
+  box-shadow: 0 30px 80px rgba(0, 0, 0, 0.35);
+  transition: transform 0.5s ease, box-shadow 0.5s ease;
+  animation: cardPop 0.8s ease both;
+}
+
+/* entrance */
+@keyframes cardPop {
+  from {
+    opacity: 0;
+    transform: translateY(40px) scale(0.97);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+/* hover */
+.carpet-card:hover {
+  transform: translateY(-16px) scale(1.04);
+  box-shadow: 0 45px 120px rgba(0, 0, 0, 0.6);
+}
+
+/* text */
+.carpet-card h3 {
+  font-size: 1.6rem;
+  font-weight: 700;
+  margin-bottom: 0.7rem;
+}
+
+.price {
+  color: #00e676;
+  font-weight: 700;
+  margin-bottom: 1rem;
+}
+
+.desc {
+  font-size: 0.95rem;
+  color: #e0e0e0;
+  line-height: 1.7;
+}
+
+/* responsive */
+@media (max-width: 768px) {
+  .carpet-bg-section {
+    padding: 4rem 1.5rem;
+  }
+}

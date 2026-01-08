@@ -1,0 +1,151 @@
+/* ===============================
+   LUXURY BOOKING FORM
+   =============================== */
+
+.booking-section {
+  min-height: 100vh;
+  background: linear-gradient(
+    135deg,
+    #0b0f14,
+    #111c24,
+    #0b0f14
+  );
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 5rem 2rem;
+}
+
+/* Glass card */
+.booking-card {
+  background: rgba(255, 255, 255, 0.08);
+  backdrop-filter: blur(18px);
+  border-radius: 28px;
+  padding: 3.5rem 3rem;
+  width: 100%;
+  max-width: 500px;
+  color: #ffffff;
+  box-shadow: 0 50px 140px rgba(0, 0, 0, 0.6);
+  animation: formReveal 1s ease-out both;
+}
+
+/* Entry animation */
+@keyframes formReveal {
+  from {
+    opacity: 0;
+    transform: translateY(50px) scale(0.96);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+/* Heading */
+.booking-card h2 {
+  font-size: 2rem;
+  letter-spacing: 2px;
+  margin-bottom: 0.5rem;
+}
+
+.subtitle {
+  font-size: 0.95rem;
+  color: #cfd8dc;
+  margin-bottom: 2.5rem;
+}
+
+/* ===============================
+   FLOATING LABEL INPUTS
+   =============================== */
+
+.input-group {
+  position: relative;
+  margin-bottom: 2rem;
+}
+
+.input-group input,
+.input-group textarea,
+.input-group select {
+  width: 100%;
+  background: transparent;
+  border: none;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.4);
+  padding: 10px 0;
+  font-size: 1rem;
+  color: #ffffff;
+  outline: none;
+  transition: all 0.4s ease;
+}
+
+/* Remove default select arrow clutter */
+.input-group select {
+  appearance: none;
+}
+
+/* Floating label */
+.input-group label {
+  position: absolute;
+  left: 0;
+  top: 10px;
+  font-size: 0.9rem;
+  color: #b0bec5;
+  pointer-events: none;
+  transition: all 0.4s ease;
+}
+
+/* Focus animation */
+.input-group input:focus,
+.input-group textarea:focus,
+.input-group select:focus {
+  border-bottom-color: #d4af37;
+}
+
+/* Float label up */
+.input-group input:focus + label,
+.input-group textarea:focus + label,
+.input-group select:focus + label,
+.input-group input:not(:placeholder-shown) + label,
+.input-group textarea:not(:placeholder-shown) + label,
+.input-group select:valid + label {
+  transform: translateY(-20px);
+  font-size: 0.75rem;
+  color: #d4af37;
+}
+
+/* ===============================
+   BUTTON — PREMIUM MOTION
+   =============================== */
+
+.luxury-btn {
+  width: 100%;
+  padding: 0.9rem;
+  border-radius: 50px;
+  border: none;
+  font-size: 1rem;
+  font-weight: 600;
+  letter-spacing: 1px;
+  background: linear-gradient(
+    135deg,
+    #d4af37,
+    #00e676
+  );
+  color: #000;
+  cursor: pointer;
+  transition: all 0.4s ease;
+}
+
+/* Hover lift */
+.luxury-btn:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 20px 50px rgba(212, 175, 55, 0.5);
+}
+
+/* ===============================
+   RESPONSIVE
+   =============================== */
+
+@media (max-width: 480px) {
+  .booking-card {
+    padding: 2.5rem 2rem;
+  }
+}

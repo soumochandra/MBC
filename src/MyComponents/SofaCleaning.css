@@ -1,0 +1,145 @@
+/* ===============================
+   PREMIUM SOFA CLEANING
+   =============================== */
+
+.sofa-section {
+  min-height: 100vh;
+  background: linear-gradient(135deg, #0b0f14, #131c22, #0b0f14);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 5rem 2rem;
+}
+
+.sofa-card {
+  background: rgba(255, 255, 255, 0.1);
+  backdrop-filter: blur(20px);
+  border-radius: 30px;
+  padding: 3.5rem 3rem;
+  max-width: 420px;
+  width: 100%;
+  color: #fff;
+  box-shadow: 0 60px 150px rgba(0, 0, 0, 0.7);
+  animation: fadeUp 1s ease both;
+}
+
+/* Entrance animation */
+@keyframes fadeUp {
+  from {
+    opacity: 0;
+    transform: translateY(50px) scale(0.96);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+.sofa-card h2 {
+  text-align: center;
+  letter-spacing: 2px;
+}
+
+.subtitle {
+  text-align: center;
+  font-size: 0.9rem;
+  color: #cfd8dc;
+  margin-bottom: 2rem;
+}
+
+/* Toggle */
+.sofa-toggle {
+  display: flex;
+  gap: 1rem;
+  margin-bottom: 2.5rem;
+}
+
+.sofa-toggle button {
+  flex: 1;
+  padding: 0.8rem;
+  border-radius: 50px;
+  border: 1px solid rgba(255, 255, 255, 0.25);
+  background: transparent;
+  color: #fff;
+  cursor: pointer;
+  transition: all 0.4s ease;
+}
+
+.sofa-toggle button.active {
+  background: linear-gradient(135deg, #d4af37, #00e676);
+  color: #000;
+  border: none;
+  box-shadow: 0 15px 40px rgba(212, 175, 55, 0.5);
+}
+
+/* Seater input */
+.seater-control {
+  margin-bottom: 2rem;
+}
+
+.seater-control label {
+  display: block;
+  margin-bottom: 0.5rem;
+  font-size: 0.9rem;
+}
+
+.seater-input {
+  width: 100%;
+  padding: 0.8rem 1.2rem;
+  border-radius: 50px;
+  border: none;
+  font-size: 1.1rem;
+  text-align: center;
+  background: rgba(255, 255, 255, 0.18);
+  color: #fff;
+  outline: none;
+  transition: all 0.4s ease;
+}
+
+.seater-input:focus {
+  background: rgba(255, 255, 255, 0.28);
+  box-shadow: 0 0 0 4px rgba(212, 175, 55, 0.4);
+}
+
+/* Price box */
+.price-box {
+  text-align: center;
+  padding: 2rem 1.5rem;
+  border-radius: 24px;
+  background: rgba(0, 0, 0, 0.4);
+  position: relative;
+  overflow: hidden;
+}
+
+.price-box h3 {
+  font-size: 2.4rem;
+  margin: 0.5rem 0;
+}
+
+.price-box span {
+  font-size: 0.85rem;
+  color: #cfd8dc;
+}
+
+/* Shine animation */
+.shine::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: -150%;
+  width: 150%;
+  height: 100%;
+  background: linear-gradient(
+    120deg,
+    transparent,
+    rgba(255, 255, 255, 0.35),
+    transparent
+  );
+  animation: shineMove 3s infinite;
+}
+
+@keyframes shineMove {
+  0% { left: -150%; }
+  50% { left: 150%; }
+  100% { left: 150%; }
+}
